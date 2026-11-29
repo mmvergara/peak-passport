@@ -9,17 +9,10 @@ Add your scout pic, name, ascent sash and biome stamps, then download a PNG or s
 
 [![Live site](https://img.shields.io/badge/try_it-peak--passport.pages.dev-5b93dc?logo=cloudflarepages&logoColor=white)](https://peak-passport.pages.dev)
 [![Deploy](https://github.com/mmvergara/peak-passport/actions/workflows/deploy.yml/badge.svg)](https://github.com/mmvergara/peak-passport/actions/workflows/deploy.yml)
-[![Stars](https://img.shields.io/github/stars/mmvergara/peak-passport?style=flat&color=5b93dc)](https://github.com/mmvergara/peak-passport/stargazers)
-[![Last commit](https://img.shields.io/github/last-commit/mmvergara/peak-passport?color=5b93dc)](https://github.com/mmvergara/peak-passport/commits/main)
-
-![Vanilla JS](https://img.shields.io/badge/vanilla-JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![HTML Canvas](https://img.shields.io/badge/HTML-Canvas-E34F26?logo=html5&logoColor=white)
-![No build step](https://img.shields.io/badge/build_step-none-6e5946)
-![Fan made](https://img.shields.io/badge/fan-made-d24f43)
 
 <a href="https://peak-passport.pages.dev"><img src="./showcase2.png" width="840" alt="PEAK Passport Maker showing a scout passport with a photo, name, passport number, Ascent 8 Scoutmaster sash and twelve biome stamps, next to the photo, identity and ascent controls" /></a>
 
-[Make yours](https://peak-passport.pages.dev) · [Features](#features) · [How to use](#how-to-use) · [Ascents and stamps](#ascents-and-stamps) · [FAQ](#faq)
+[Make yours](https://peak-passport.pages.dev) · [Features](#features) · [How to use](#how-to-use) · [Ascents and stamps](#ascents-and-stamps)
 
 </div>
 
@@ -83,71 +76,13 @@ Plus two secret stamps: **Tomb** and **Nadir** 👀
   </tr>
 </table>
 
-## FAQ
-
-<details>
-<summary><b>What is PEAK?</b></summary>
-
-PEAK is a co-op climbing game by Aggro Crab and Landfall. You and your friends play lost nature scouts climbing a mysterious island's mountain to escape, through biomes like the Shore, Tropics, Alpine and Mesa. This passport maker is a fan project and isn't affiliated with either studio.
-
-</details>
-
-<details>
-<summary><b>How do I make a PEAK passport?</b></summary>
-
-Go to [peak-passport.pages.dev](https://peak-passport.pages.dev), add a screenshot of your scout, fill in your details, pick your ascent and stamps, then click **Download**. It takes about a minute.
-
-</details>
-
-<details>
-<summary><b>How do I share my PEAK passport to my Instagram story?</b></summary>
-
-Click **Share as Story** and pick a layout. On a phone, it opens the share sheet so you can post it straight to Instagram. On a computer, it downloads a 9:16 PNG you can upload.
-
-</details>
-
-<details>
-<summary><b>Is my photo uploaded anywhere?</b></summary>
-
-No. The passport is drawn in your browser, and your photo never leaves your device. The site counts visits with cookie-free Cloudflare Web Analytics and nothing else.
-
-</details>
-
-<details>
-<summary><b>Is it free?</b></summary>
-
-Yes, free and open source, with no sign-up and no watermark beyond the small "issued at" line on the passport.
-
-</details>
-
 ## Run it locally
 
-No build step. The whole site is three plain files in `public/`.
+No build step. Clone the repo and open `public/index.html` in your browser.
 
 ```sh
 git clone https://github.com/mmvergara/peak-passport.git
-cd peak-passport
-open public/index.html   # or xdg-open on Linux
-```
-
-```
-public/
-├── index.html   page and controls
-├── main.js      passport and story rendering (HTML canvas)
-├── styles.css   styles
-└── logo.svg     logo, plus favicon and touch icons
-```
-
-## Deploy
-
-Hosted on [Cloudflare Pages](https://pages.cloudflare.com). Every push to `main` deploys automatically through GitHub Actions ([`.github/workflows/deploy.yml`](./.github/workflows/deploy.yml)), uploading only the `public/` folder.
-
-To deploy by hand instead:
-
-```sh
-npm install
-npx wrangler login   # once
-npm run deploy
+open peak-passport/public/index.html   # or xdg-open on Linux
 ```
 
 ## Contributing
