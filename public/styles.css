@@ -27,6 +27,7 @@ body {
   max-width: 1320px; margin: 0 auto; padding: 22px 24px 8px;
 }
 .brand { display: flex; align-items: center; gap: 10px; font-size: 26px; font-weight: 700; color: var(--blue); letter-spacing: .02em; }
+.brand-logo { width: 40px; height: 40px; flex: none; }
 .brand b { color: var(--ink-d); font-weight: 600; }
 
 .layout {

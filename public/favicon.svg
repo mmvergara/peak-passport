@@ -1,4 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="15" fill="#5b93dc"/>
-  <path d="M11 50 L24.5 27 L30 33 L37 13 L53 50 Z" fill="#fff6df" stroke="#fff6df" stroke-width="5" stroke-linejoin="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><circle cx="128" cy="128" r="123" fill="#fff6df"/><path fill="#5b93dc" fill-rule="evenodd" d="M4.00 128.00 A124 124 0 1 0 252.00 128.00 A124 124 0 1 0 4.00 128.00 Z M26.00 128.00 A102 102 0 1 0 230.00 128.00 A102 102 0 1 0 26.00 128.00 Z M44.00 128.00 A84 84 0 1 0 212.00 128.00 A84 84 0 1 0 44.00 128.00 Z M65.18 163.12 L101.12 100.87 L121.28 135.79 L148.16 89.23 L190.82 163.12 Z M166.00 94.00 A12 12 0 1 0 190.00 94.00 A12 12 0 1 0 166.00 94.00 Z"/></svg>
