@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://peak-passport.pages.dev/sitemap.xml

@@ -9,3 +9,6 @@
 
 node_modules
 .cloudflare
+
+# SEO asset build scratch
+tools/seo-assets/.passport.png

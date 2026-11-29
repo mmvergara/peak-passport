@@ -1,0 +1,20 @@
+# PEAK Passport Maker
+
+> A free, fan-made web app that makes a scout passport image for PEAK, the co-op climbing game by Aggro Crab and Landfall. Players add their scout's photo, name, passport number, highest ascent sash and the biomes they've reached, then download a PNG or share a 9:16 Instagram story. It runs in the browser; photos are never uploaded. Unofficial, not affiliated with Aggro Crab or Landfall.
+
+## Use it
+
+- [PEAK Passport Maker](https://peak-passport.pages.dev/): the app, plus a how-to guide, the ascent sash list, the biome stamp list and answers to common questions
+
+## What a passport shows
+
+- Photo: upload, drag and drop, or paste a screenshot; drag to move and scroll to zoom
+- Identity: name, passport number (its letter follows the name's first letter, like in-game), nationality (CRABLAND by default) and date of issue
+- Ascent sash medal: Peak (Tadpole), Ascent 1 (Rabbit), 2 (Raccoon), 3 (Mule), 4 (Kangaroo), 5 (Owl), 6 (Wolf), 7 (Goat), 8 (Scoutmaster)
+- Expedition stamps: Shore, Tropics, Roots, Alpine, Mesa, Caldera, Gloom, The Kiln, The Citadel, Peak, plus two secret stamps, Tomb and Nadir; unselected biomes show a locked "?" stamp
+- Export: PNG download, or a story image in three layouts (Paper, Summit, Ascent)
+
+## Project
+
+- [Source code](https://github.com/mmvergara/peak-passport): plain HTML, CSS and JavaScript, open to issues and pull requests
+- [Creator on X](https://x.com/itscrownie)

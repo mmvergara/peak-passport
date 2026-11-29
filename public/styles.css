@@ -26,7 +26,7 @@ body {
   display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap;
   max-width: 1320px; margin: 0 auto; padding: 22px 24px 8px;
 }
-.brand { display: flex; align-items: center; gap: 10px; font-size: 26px; font-weight: 700; color: var(--blue); letter-spacing: .02em; }
+.brand { margin: 0; line-height: 1.2; display: flex; align-items: center; gap: 10px; font-size: 26px; font-weight: 700; color: var(--blue); letter-spacing: .02em; }
 .brand-logo { width: 40px; height: 40px; flex: none; }
 .brand b { color: var(--ink-d); font-weight: 600; }
 
@@ -172,7 +172,49 @@ input[type="range"] { width: 100%; accent-color: var(--blue); }
 .socials a:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
 .socials svg { width: 20px; height: 20px; fill: currentColor; }
 
+/* guide: crawlable how-to and reference content below the tool */
+.guide {
+  max-width: 1320px; margin: 0 auto; padding: 8px 24px 24px;
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start;
+}
+.guide h2 { margin: 0; font-size: 22px; line-height: 1.2; color: var(--blue); }
+.guide p { margin: 0; line-height: 1.55; color: var(--ink-d); font-weight: 500; }
+.guide-intro { grid-column: 1 / -1; display: grid; gap: 8px; max-width: 78ch; padding: 8px 4px 4px; }
+.guide-intro h2 { font-size: 28px; color: var(--ink-d); }
+.guide-card {
+  border: 2px solid var(--edge); border-radius: var(--radius); background: var(--paper);
+  padding: 18px 20px 20px; display: grid; gap: 12px; box-shadow: 0 4px 0 var(--edge);
+}
+.steps { margin: 0; padding-left: 22px; display: grid; gap: 8px; line-height: 1.5; font-weight: 500; }
+.steps li::marker { color: var(--blue); font-weight: 700; }
+.steps b, .guide-card p b { font-weight: 600; }
+.sash-list, .stamp-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.sash-list { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+.sash-list li { display: flex; align-items: center; gap: 10px; font-weight: 500; line-height: 1.15; }
+.sash-list b { display: block; font-size: 13px; font-weight: 600; color: var(--blue-d); }
+.sash-dot {
+  width: 34px; height: 34px; flex: none; border-radius: 50%; display: grid; place-items: center;
+  background: radial-gradient(circle, #fff6df 0 9.5px, var(--c) 10.5px); border: 3px solid var(--d);
+  color: var(--ink-d); font-weight: 700; font-size: 12px;
+}
+.guide-card.how { grid-row: span 2; }
+.stamp-list { display: flex; flex-wrap: wrap; }
+.stamp-list li {
+  padding: 5px 12px; border-radius: 999px; border: 2px dashed var(--c); color: var(--c);
+  background: var(--paper-2); font-weight: 600; font-size: 14px; filter: brightness(.85);
+}
+.faq { grid-column: 1 / -1; gap: 6px; }
+.faq h2 { margin-bottom: 6px; }
+.faq h3 { margin: 10px 0 0; font-size: 17px; color: var(--ink-d); }
+.faq p { max-width: 78ch; }
+.site-foot { max-width: 1320px; margin: 0 auto; padding: 8px 24px 40px; text-align: center; font-size: 13px; color: var(--ink); }
+.site-foot p { margin: 4px 0; }
+.site-foot a { color: var(--blue-d); font-weight: 600; }
+
 @media (max-width: 980px) {
+  .guide { grid-template-columns: 1fr; padding: 0 16px 16px; }
+  .guide-card.how { grid-row: auto; }
+  .site-foot { padding: 4px 16px 32px; }
   .layout { grid-template-columns: 1fr; padding: 8px 16px 40px; }
   .top { padding: 18px 16px 6px; }
   .preview { position: static; }

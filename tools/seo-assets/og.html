@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Social preview template</title>
+<!-- Template for public/og-image.jpg (1200x630). Rendered by build.py; .passport.png is drawn by the app. -->
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    width: 1200px; height: 630px; overflow: hidden; position: relative;
+    font-family: Fredoka, sans-serif; color: #4d3d30;
+    background-color: #d3c8ab;
+    background-image: radial-gradient(rgba(110, 89, 70, .16) 1.6px, transparent 1.8px);
+    background-size: 16px 16px;
+  }
+  .copy { position: absolute; left: 64px; top: 64px; width: 470px; }
+  .brand { display: flex; align-items: center; gap: 16px; }
+  .brand img { width: 84px; height: 84px; }
+  .brand span { font-size: 30px; font-weight: 700; color: #5b93dc; letter-spacing: .02em; line-height: 1; }
+  .brand span b { display: block; color: #4d3d30; font-weight: 600; margin-top: 4px; }
+  h1 { font-size: 62px; line-height: 1.02; font-weight: 700; margin-top: 44px; letter-spacing: -.01em; }
+  h1 em { font-style: normal; color: #5b93dc; }
+  p { font-size: 25px; font-weight: 500; color: #6e5946; margin-top: 22px; line-height: 1.3; }
+  .url {
+    position: absolute; left: 64px; bottom: 56px; display: inline-flex; align-items: center;
+    background: #5b93dc; color: #fff; font-weight: 600; font-size: 24px; padding: 12px 22px;
+    border-radius: 16px; box-shadow: 0 4px 0 #3f74bd;
+  }
+  .card {
+    position: absolute; right: -70px; top: 92px; width: 720px; padding: 14px; border-radius: 30px;
+    background: #b9ab8b; transform: rotate(-5deg);
+    box-shadow: 0 2px 0 #a8997a inset, 0 30px 60px -20px rgba(60, 45, 30, .55);
+  }
+  .card img { display: block; width: 100%; border-radius: 18px; }
+</style>
+</head>
+<body>
+  <div class="copy">
+    <div class="brand"><img id="logo" alt=""><span>PEAK<b>Passport Maker</b></span></div>
+    <h1>Make your own <em>scout passport</em></h1>
+    <p>Photo, ascent sash and biome stamps. Free, in your browser.</p>
+  </div>
+  <div class="url">peak-passport.pages.dev</div>
+  <div class="card"><img src=".passport.png" alt=""></div>
+  <script>document.getElementById('logo').src = new URLSearchParams(location.search).get('logo') || '../../public/logo.svg';</script>
+</body>
+</html>

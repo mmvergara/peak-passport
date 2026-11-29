@@ -3,24 +3,109 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PEAK Passport Maker · make your scout passport</title>
-  <meta name="description" content="Fan-made PEAK passport generator. Upload your scout pic, set name, passport no. and biome stamps, download a PNG.">
+  <title>PEAK Passport Maker · Free Scout Passport Generator</title>
+  <meta name="description" content="Make your own PEAK scout passport for free. Add your in-game photo, name, ascent sash and biome stamps, then download a PNG or share it to your story.">
+  <link rel="canonical" href="https://peak-passport.pages.dev/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#5b93dc">
+  <meta name="author" content="itscrownie">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PEAK Passport Maker">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://peak-passport.pages.dev/">
+  <meta property="og:title" content="PEAK Passport Maker · Make your own scout passport">
+  <meta property="og:description" content="Turn your PEAK climbs into a scout passport: your photo, ascent sash and biome stamps. Free, in your browser, no sign-up.">
+  <meta property="og:image" content="https://peak-passport.pages.dev/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A PEAK scout passport with a photo, name, Ascent 8 Scoutmaster sash and twelve biome stamps">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@itscrownie">
+  <meta name="twitter:title" content="PEAK Passport Maker · Make your own scout passport">
+  <meta name="twitter:description" content="Your photo, ascent sash and biome stamps on a PEAK scout passport. Free, in your browser.">
+  <meta name="twitter:image" content="https://peak-passport.pages.dev/og-image.jpg">
+  <meta name="twitter:image:alt" content="A PEAK scout passport with a photo, name, Ascent 8 Scoutmaster sash and twelve biome stamps">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Darumadrop+One&family=Fredoka:wght@500;600;700&family=Space+Mono:wght@700&display=swap" rel="stylesheet">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
   <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://peak-passport.pages.dev/#website",
+        "url": "https://peak-passport.pages.dev/",
+        "name": "PEAK Passport Maker",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://peak-passport.pages.dev/#creator" }
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://peak-passport.pages.dev/#app",
+        "name": "PEAK Passport Maker",
+        "url": "https://peak-passport.pages.dev/",
+        "description": "A free, fan-made web app that makes a scout passport image for the co-op climbing game PEAK, with your photo, name, ascent sash and biome stamps.",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript and HTML5 canvas",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "image": "https://peak-passport.pages.dev/og-image.jpg",
+        "screenshot": "https://peak-passport.pages.dev/og-image.jpg",
+        "featureList": [
+          "Upload, drop or paste a scout photo",
+          "Name, passport number, nationality and date of issue",
+          "Ascent sashes from Peak (Tadpole) to Ascent 8 (Scoutmaster)",
+          "Twelve biome expedition stamps, including Tomb and Nadir",
+          "Download as PNG",
+          "Share as a 9:16 Instagram story in three layouts",
+          "Runs in the browser; photos are never uploaded"
+        ],
+        "about": {
+          "@type": "VideoGame",
+          "name": "PEAK",
+          "author": [
+            { "@type": "Organization", "name": "Aggro Crab" },
+            { "@type": "Organization", "name": "Landfall" }
+          ],
+          "sameAs": "https://store.steampowered.com/app/3527290/PEAK/"
+        },
+        "creator": { "@id": "https://peak-passport.pages.dev/#creator" },
+        "isPartOf": { "@id": "https://peak-passport.pages.dev/#website" },
+        "codeRepository": "https://github.com/mmvergara/peak-passport"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://peak-passport.pages.dev/#creator",
+        "name": "itscrownie",
+        "url": "https://x.com/itscrownie",
+        "sameAs": [
+          "https://x.com/itscrownie",
+          "https://www.instagram.com/itscrownie/",
+          "https://github.com/mmvergara"
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <header class="top">
     <div>
-      <div class="brand">
+      <h1 class="brand">
         <img class="brand-logo" src="logo.svg" alt="" width="40" height="40">
         <span>PEAK <b>Passport Maker</b></span>
-      </div>
+      </h1>
       <p class="legal">Unofficial fan tool. Not affiliated with Aggro Crab or Landfall. Images stay in your browser.</p>
     </div>
   </header>
@@ -115,6 +200,79 @@
       </div>
     </section>
   </main>
+
+  <article class="guide" aria-labelledby="guideTitle">
+    <header class="guide-intro">
+      <h2 id="guideTitle">Your PEAK climbs, stamped in a passport</h2>
+      <p>PEAK Passport Maker is a free, fan-made tool for players of PEAK, the co-op climbing game by Aggro Crab and Landfall. It turns your progress into a shareable scout passport: your scout's photo, your name, the highest ascent you've cleared and every biome you've climbed through, stamped like a real travel document. It runs entirely in your browser, needs no account and never uploads your photo.</p>
+    </header>
+
+    <section class="guide-card how" aria-labelledby="howTitle">
+      <h2 id="howTitle">How to make your PEAK passport</h2>
+      <ol class="steps">
+        <li><b>Grab a screenshot of your scout.</b> Pose your character in-game and take a screenshot.</li>
+        <li><b>Add your photo.</b> Upload it, drag it onto the passport, or paste it straight from your clipboard. Drag to move it and scroll or use the slider to zoom.</li>
+        <li><b>Fill in your identity.</b> Type your scout name. The passport number's letter comes from your name's first letter, like in-game. Nationality starts as CRABLAND, and you can change it.</li>
+        <li><b>Pick your highest ascent</b> to get that sash's medal, then <b>stamp every biome</b> you've reached.</li>
+        <li><b>Save or share.</b> Download a PNG, or tap Share as Story to pick a 9:16 layout for Instagram and share it from your phone.</li>
+      </ol>
+    </section>
+
+    <section class="guide-card" aria-labelledby="sashTitle">
+      <h2 id="sashTitle">Ascent sashes</h2>
+      <p>Each ascent you clear in PEAK earns a scout sash. Pick the highest one you've cleared and the passport medal takes its color.</p>
+      <ul class="sash-list">
+        <li style="--c:#5e8f7f;--d:#2c4a40"><span class="sash-dot">P</span><span><b>Peak</b> Tadpole</span></li>
+        <li style="--c:#a49a2c;--d:#4f4a12"><span class="sash-dot">1</span><span><b>Ascent 1</b> Rabbit</span></li>
+        <li style="--c:#4a4a4a;--d:#1a1a1a"><span class="sash-dot">2</span><span><b>Ascent 2</b> Raccoon</span></li>
+        <li style="--c:#b07352;--d:#5a3424"><span class="sash-dot">3</span><span><b>Ascent 3</b> Mule</span></li>
+        <li style="--c:#d24f43;--d:#6e2520"><span class="sash-dot">4</span><span><b>Ascent 4</b> Kangaroo</span></li>
+        <li style="--c:#7d52bd;--d:#33204f"><span class="sash-dot">5</span><span><b>Ascent 5</b> Owl</span></li>
+        <li style="--c:#b9b9b9;--d:#4c4c4c"><span class="sash-dot">6</span><span><b>Ascent 6</b> Wolf</span></li>
+        <li style="--c:#c99c2a;--d:#5e4510"><span class="sash-dot">7</span><span><b>Ascent 7</b> Goat</span></li>
+        <li style="--c:#1d2a66;--d:#0b0f2a"><span class="sash-dot">8</span><span><b>Ascent 8</b> Scoutmaster</span></li>
+      </ul>
+    </section>
+
+    <section class="guide-card" aria-labelledby="stampTitle">
+      <h2 id="stampTitle">Biome expedition stamps</h2>
+      <p>Stamp each biome you've climbed through. Biomes you leave off show as locked “?” stamps, just like an unfinished passport.</p>
+      <ul class="stamp-list">
+        <li style="--c:#e1a23c">Shore</li>
+        <li style="--c:#3f9d55">Tropics</li>
+        <li style="--c:#8a6a3e">Roots</li>
+        <li style="--c:#4a93d2">Alpine</li>
+        <li style="--c:#cf6a3a">Mesa</li>
+        <li style="--c:#c4433a">Caldera</li>
+        <li style="--c:#7470c4">Gloom</li>
+        <li style="--c:#e0602a">The Kiln</li>
+        <li style="--c:#5f6f80">The Citadel</li>
+        <li style="--c:#d27858">Peak</li>
+        <li style="--c:#a8783a">Tomb</li>
+        <li style="--c:#2f7d6b">Nadir</li>
+      </ul>
+      <p class="note">Tomb and Nadir are the two secret stamps.</p>
+    </section>
+
+    <section class="guide-card faq" aria-labelledby="faqTitle">
+      <h2 id="faqTitle">Questions</h2>
+      <h3>Is PEAK Passport Maker free?</h3>
+      <p>Yes. There's no account, no watermark and nothing to install. Open the page and make as many passports as you like.</p>
+      <h3>Is my photo uploaded anywhere?</h3>
+      <p>No. The passport is drawn on an HTML canvas in your browser, so your photo never leaves your device. Your name, number and stamps are saved only in your browser so they're still there next time.</p>
+      <h3>Is this the passport from the game?</h3>
+      <p>No. In PEAK, the passport is where you change your scout's look. This tool makes a separate passport image you can save and share, styled after the game. It's an unofficial fan project, not made by Aggro Crab or Landfall.</p>
+      <h3>How do I share my passport to Instagram?</h3>
+      <p>Tap <b>Share as Story</b>, pick one of the three 9:16 layouts (Paper, Summit or Ascent), then tap Share on your phone and choose Instagram. On a computer, download the story image instead.</p>
+      <h3>Does it work on my phone?</h3>
+      <p>Yes. It works in any modern mobile or desktop browser. On a phone, drag with one finger to move your photo and use the zoom slider.</p>
+    </section>
+  </article>
+
+  <footer class="site-foot">
+    <p>PEAK Passport Maker is an unofficial fan project. Not affiliated with Aggro Crab or Landfall. PEAK and its art belong to them.</p>
+    <p><a href="https://github.com/mmvergara/peak-passport" target="_blank" rel="noopener">Source code on GitHub</a> · Made by <a href="https://x.com/itscrownie" target="_blank" rel="noopener">@itscrownie</a></p>
+  </footer>
 
   <dialog class="story-dlg" id="storyDlg" aria-labelledby="storyTitle">
     <div class="story-head">
